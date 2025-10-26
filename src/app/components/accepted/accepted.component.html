@@ -1,0 +1,54 @@
+<div class="bloco-accepted" fxLayout *ngFor="let lead of leads">
+    @if (lead.status) {
+        <ng-container>
+            <div class="user">
+                <span class="initial-letter">{{lead.contactFirstName[0]}}</span>
+                <div>
+                    <span class="name">{{lead.contactFullName}}</span>
+                    <br>
+                    <span class="data-hora">{{lead.dateCreated}}</span>
+                </div>
+            </div>
+    
+            <hr class="separator">
+    
+            <div class="user-info">
+                <span class="material-icons-outlined">
+                    location_on
+                </span>
+                <span>{{lead.suburb}}</span>
+    
+                <span class="material-icons-outlined">
+                    card_travel
+                </span>
+                <span>{{lead.category}}</span>
+                
+                <span>Job Id:</span>
+                <span>{{lead.id}}</span>
+    
+                <span>$ {{lead.price}}</span>
+                <span>Lead Invitation</span>
+            </div>
+    
+            <hr class="separator">
+    
+            <div class="accepted-info">
+                <div class="contact-info">
+                    <span class="material-icons-outlined">
+                        phone
+                    </span>
+                    <span>{{lead.phoneNumber}}</span>
+    
+                    <span class="material-icons-outlined">
+                        email
+                    </span>
+                    <span>{{lead.contactEmail}}</span>
+                </div>
+    
+                <div>
+                    <span>{{lead.description}}</span>
+                </div>
+            </div>
+        </ng-container>
+    }
+</div>

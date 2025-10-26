@@ -1,0 +1,60 @@
+:host {
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #f0f0f0;
+
+    .separator {
+        color: #f0f0f0;
+        width: 100%;
+    }
+  }
+  
+  .tabs-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  
+  .tab-buttons {
+    display: flex;
+    gap: 0;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e0e0e0;
+  }
+  
+  .tab-button {
+    background: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #666;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+    width: calc(50% - 5px);
+    margin: 0 1.5px;
+    
+    &:hover {
+      color: #333;
+      background-color: #f8f8f8;
+    }
+    
+    &.active {
+      color: #616161;
+      border-bottom-color: #ff6b35;
+      background-color: white;
+    }
+  }
+  
+  .tab-content {
+    flex: 1;
+    overflow-y: auto;
+  }
+  
+  router-outlet {
+    display: block;
+  }

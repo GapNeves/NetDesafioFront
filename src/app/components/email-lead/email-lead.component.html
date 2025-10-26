@@ -1,0 +1,37 @@
+<div class="dialog-header">
+  <h2 mat-dialog-title>Enviar Email</h2>
+  <button mat-icon-button mat-dialog-close (click)="closeDialog()">
+    <span class="material-icons-outlined">
+      close
+    </span>
+  </button>
+</div>
+
+<mat-dialog-content>
+  <form class="form-email">
+    <mat-form-field appearance="fill" class="full-width">
+      <mat-label>De</mat-label>
+      <input matInput type="email" required [value]="lead.contactEmail" disabled>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill" class="full-width">
+      <mat-label>Para</mat-label>
+      <input matInput type="email" value="vendas@test.com" required disabled>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill" class="full-width">
+      <mat-label>Assunto</mat-label>
+      <input matInput required>
+    </mat-form-field>
+
+    <mat-form-field appearance="fill" class="full-width">
+      <mat-label>Conteúdo</mat-label>
+      <textarea matInput rows="6" required></textarea>
+    </mat-form-field>
+  </form>
+</mat-dialog-content>
+
+<mat-dialog-actions class="btn-actions">
+  <button mat-button mat-dialog-close class="btn-cancel" (click)="closeDialog()">Cancel</button>
+  <button mat-raised-button color="primary" (click)="sendEmail()" class="btn-send">Send</button>
+</mat-dialog-actions>

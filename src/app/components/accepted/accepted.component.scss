@@ -1,0 +1,57 @@
+.bloco-accepted {
+    margin: 0.5rem;
+    background-color: #ffffff;
+    color: #969696;
+
+    .user {
+        padding: 0.5rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+
+        .name {
+            font-size: 1.5rem;
+            color: #4d4c4c;
+        }
+
+        .initial-letter {
+            margin: 0 0.5rem;
+            font-size: 1.5rem;
+            font-weight: bold;
+            background-color: #FE8831;
+            color: #ffffff;
+            padding: 0.5rem 1rem;
+            border-radius: 50%;
+        }
+    }
+
+
+    .user-info {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-left: 1rem;
+    }
+
+    .accepted-info {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 0.5rem;
+
+        .contact-info {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+
+            .material-icons-outlined {
+                color: #616161
+            }
+
+            span {
+                color: #FE8831;
+            }
+        }
+    }
+}
